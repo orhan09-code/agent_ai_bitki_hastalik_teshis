@@ -41,7 +41,13 @@ Bu proje, derin öğrenme (Deep Learning) ve hibrit modelleme kullanarak bitki y
 - **Veri Seti:** PlantVillage ve PlantDoc veri setleri kullanılmıştır.
 - **Model:** Transfer Learning (MobileNetV2) ile eğitilmiştir.
 
----
+### 📥 Model Dosyasını İndirin / Download Model File
+> **Not:** Model dosyası (.h5) büyük boyutta olduğu için GitHub'a doğrudan yüklenmemiştir. Uygulamanın çalışması için aşağıdaki linkten modeli indirip `saved_models/` klasörüne yerleştirmeniz gerekmektedir.
+>
+> **Note:** Since the model file (.h5) is large, it has not been uploaded directly to GitHub. To run the app, please download the model from the link below and place it in the `saved_models/` folder.
+
+📌 **[MODEL İNDİRME LİNKİ / DOWNLOAD LINK HERE]**
+https://drive.google.com/drive/folders/1rY0tZYxxWOVYJhtPHErM3JKXR5bbewvE?usp=sharing
 
 
 
