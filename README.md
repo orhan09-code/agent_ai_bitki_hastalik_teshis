@@ -52,5 +52,5 @@ https://drive.google.com/drive/folders/1rY0tZYxxWOVYJhtPHErM3JKXR5bbewvE?usp=sha
 
 
 ---
-**Geliştirici / Developer:** Orhan
+**Geliştirici / Developer:** Orhan-Merve
 **Üniversite / University:** Afyon Kocatepe Üniversitesi (AKÜ) - MIS
